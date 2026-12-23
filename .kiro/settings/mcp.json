@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "coinstats": { "url": "https://mcp.coinstats.app/mcp" }
+  }
+}
